@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://forbisk.github.io/edita/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/de/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/en/</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/impressum.html</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/impressum.html"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/de/impressum.html</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/impressum.html"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/en/impressum.html</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/impressum.html"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/privatumas.html</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/privatumas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/privatumas.html"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/de/datenschutz.html</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/privatumas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/privatumas.html"/>
+  </url>
+  <url>
+    <loc>https://forbisk.github.io/edita/en/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://forbisk.github.io/edita/privatumas.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://forbisk.github.io/edita/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://forbisk.github.io/edita/en/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://forbisk.github.io/edita/privatumas.html"/>
+  </url>
+</urlset>
